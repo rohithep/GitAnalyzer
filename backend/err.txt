@@ -1,0 +1,12 @@
+Cannot find module './util.inspect'
+Require stack:
+- D:\github project extractor\app\backend\node_modules\object-inspect\index.js
+- D:\github project extractor\app\backend\node_modules\side-channel\index.js
+- D:\github project extractor\app\backend\node_modules\qs\lib\stringify.js
+- D:\github project extractor\app\backend\node_modules\qs\lib\index.js
+- D:\github project extractor\app\backend\node_modules\express\lib\middleware\query.js
+- D:\github project extractor\app\backend\node_modules\express\lib\application.js
+- D:\github project extractor\app\backend\node_modules\express\lib\express.js
+- D:\github project extractor\app\backend\node_modules\express\index.js
+- D:\github project extractor\app\backend\src\server.js
+- D:\github project extractor\app\backend\[eval]
